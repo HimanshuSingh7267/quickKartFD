@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bgRice" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f5f5f4"/>
+    </radialGradient>
+    <linearGradient id="bagRice" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b71c1c"/>
+      <stop offset="28%" stop-color="#e53935"/>
+      <stop offset="72%" stop-color="#c62828"/>
+      <stop offset="100%" stop-color="#8e0000"/>
+    </linearGradient>
+    <linearGradient id="goldPanel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff8e1"/>
+      <stop offset="100%" stop-color="#ffe082"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgRice)"/>
+  <ellipse cx="200" cy="348" rx="95" ry="15" fill="#000000" opacity="0.14"/>
+  <!-- Pouch body -->
+  <path d="M116 68 L284 68 L296 322 Q296 342 200 342 Q104 342 104 322 Z" fill="url(#bagRice)"/>
+  <!-- Top seal crimp -->
+  <rect x="114" y="64" width="172" height="16" rx="4" fill="#8e0000"/>
+  <!-- Gold decorative arch -->
+  <rect x="128" y="106" width="144" height="164" rx="16" fill="url(#goldPanel)" stroke="#fbc02d" stroke-width="3"/>
+  <!-- Rice grain illustration -->
+  <g fill="#ffffff" stroke="#d7ccc8" stroke-width="0.8">
+    <ellipse cx="182" cy="238" rx="10" ry="3" transform="rotate(-20 182 238)"/>
+    <ellipse cx="202" cy="234" rx="10" ry="3" transform="rotate(15 202 234)"/>
+    <ellipse cx="218" cy="242" rx="10" ry="3" transform="rotate(-10 218 242)"/>
+    <ellipse cx="192" cy="248" rx="10" ry="3" transform="rotate(25 192 248)"/>
+    <ellipse cx="210" cy="250" rx="10" ry="3" transform="rotate(-25 210 250)"/>
+  </g>
+  <!-- Typography -->
+  <text x="200" y="138" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="13" fill="#8e0000" letter-spacing="1.5">ROYAL HARVEST</text>
+  <text x="200" y="172" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="24" fill="#4e342e">BASMATI</text>
+  <text x="200" y="196" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="14" fill="#b71c1c" letter-spacing="2">AGED RICE</text>
+  <line x1="154" y1="210" x2="246" y2="210" stroke="#fbc02d" stroke-width="2"/>
+  <rect x="166" y="290" width="68" height="24" rx="12" fill="#fff8e1"/>
+  <text x="200" y="306" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="12" fill="#8e0000">1 kg</text>
+</svg>
+

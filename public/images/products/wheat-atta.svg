@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bgAtta" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f5f5f4"/>
+    </radialGradient>
+    <linearGradient id="bagAtta" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e65100"/>
+      <stop offset="30%" stop-color="#fb8c00"/>
+      <stop offset="72%" stop-color="#ef6c00"/>
+      <stop offset="100%" stop-color="#bf360c"/>
+    </linearGradient>
+    <linearGradient id="creamLabel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fffdf7"/>
+      <stop offset="100%" stop-color="#fff3e0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bgAtta)"/>
+  <ellipse cx="200" cy="350" rx="102" ry="16" fill="#000000" opacity="0.14"/>
+  <!-- 5kg sack body -->
+  <path d="M108 66 L292 66 L306 320 Q306 344 200 344 Q94 344 94 320 Z" fill="url(#bagAtta)"/>
+  <!-- Top folded seal -->
+  <rect x="106" y="60" width="188" height="18" rx="5" fill="#bf360c"/>
+  <!-- Cream front panel -->
+  <rect x="122" y="102" width="156" height="176" rx="18" fill="url(#creamLabel)" stroke="#ffb74d" stroke-width="3"/>
+  <!-- Wheat stalk icon -->
+  <g stroke="#d84315" stroke-width="2.5" fill="#ffb300">
+    <line x1="200" y1="224" x2="200" y2="262"/>
+    <ellipse cx="192" cy="234" rx="6" ry="3.5" transform="rotate(-35 192 234)"/>
+    <ellipse cx="208" cy="234" rx="6" ry="3.5" transform="rotate(35 208 234)"/>
+    <ellipse cx="192" cy="246" rx="6" ry="3.5" transform="rotate(-35 192 246)"/>
+    <ellipse cx="208" cy="246" rx="6" ry="3.5" transform="rotate(35 208 246)"/>
+  </g>
+  <!-- Typography -->
+  <text x="200" y="134" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="13" fill="#bf360c" letter-spacing="1.2">CHAKKI FRESH</text>
+  <text x="200" y="168" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="25" fill="#4e342e">WHOLE</text>
+  <text x="200" y="196" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="25" fill="#4e342e">WHEAT ATTA</text>
+  <text x="200" y="216" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="11" fill="#e65100">100% MP SHARBATI</text>
+  <rect x="164" y="294" width="72" height="24" rx="12" fill="#fff8e1"/>
+  <text x="200" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="12" fill="#bf360c">5 kg</text>
+</svg>
+
